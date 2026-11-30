@@ -1,8 +1,8 @@
 # 学习进度
 
-next_day: 3
+next_day: 4
 cycle: 3
-last_run: 2026-11-29
+last_run: 2026-11-30
 
 ## 你的反馈
 
@@ -87,3 +87,4 @@ last_run: 2026-11-29
 | 30 | 2026-11-27 | 系统设计题（二）+ 总复习：Coding / 深度研究 Agent（第二轮） | [c2-day-30.md](notes/c2-day-30.md) |
 | 1 | 2026-11-28 | LLM 基础（第三轮） | [c3-day-01.md](notes/c3-day-01.md) |
 | 2 | 2026-11-29 | Prompt 工程（第三轮） | [c3-day-02.md](notes/c3-day-02.md) |
+| 3 | 2026-11-30 | 什么是 Agent（第三轮） | [c3-day-03.md](notes/c3-day-03.md) |

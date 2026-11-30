@@ -74,3 +74,4 @@
 
 * [Day 01 · LLM 基础（第三轮）](notes/c3-day-01.md)
 * [Day 02 · Prompt 工程（第三轮）](notes/c3-day-02.md)
+* [Day 03 · 什么是 Agent（第三轮）](notes/c3-day-03.md)
