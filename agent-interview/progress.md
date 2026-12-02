@@ -1,8 +1,8 @@
 # 学习进度
 
-next_day: 5
+next_day: 6
 cycle: 3
-last_run: 2026-12-01
+last_run: 2026-12-02
 
 ## 你的反馈
 
@@ -89,3 +89,4 @@ last_run: 2026-12-01
 | 2 | 2026-11-29 | Prompt 工程（第三轮） | [c3-day-02.md](notes/c3-day-02.md) |
 | 3 | 2026-11-30 | 什么是 Agent（第三轮） | [c3-day-03.md](notes/c3-day-03.md) |
 | 4 | 2026-12-01 | Function Calling / Tool Use（第三轮） | [c3-day-04.md](notes/c3-day-04.md) |
+| 5 | 2026-12-02 | 工具设计（第三轮） | [c3-day-05.md](notes/c3-day-05.md) |
