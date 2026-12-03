@@ -77,3 +77,4 @@
 * [Day 03 · 什么是 Agent（第三轮）](notes/c3-day-03.md)
 * [Day 04 · Function Calling / Tool Use（第三轮）](notes/c3-day-04.md)
 * [Day 05 · 工具设计（第三轮）](notes/c3-day-05.md)
+* [Day 06 · ReAct（第三轮）](notes/c3-day-06.md)
