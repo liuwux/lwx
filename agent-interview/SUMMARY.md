@@ -78,3 +78,4 @@
 * [Day 04 · Function Calling / Tool Use（第三轮）](notes/c3-day-04.md)
 * [Day 05 · 工具设计（第三轮）](notes/c3-day-05.md)
 * [Day 06 · ReAct（第三轮）](notes/c3-day-06.md)
+* [Day 07 · 规划（第三轮）](notes/c3-day-07.md)
