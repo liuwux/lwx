@@ -1,8 +1,8 @@
 # 学习进度
 
-next_day: 8
+next_day: 9
 cycle: 3
-last_run: 2026-12-04
+last_run: 2026-12-06
 
 ## 你的反馈
 
@@ -92,3 +92,4 @@ last_run: 2026-12-04
 | 5 | 2026-12-02 | 工具设计（第三轮） | [c3-day-05.md](notes/c3-day-05.md) |
 | 6 | 2026-12-03 | ReAct（第三轮） | [c3-day-06.md](notes/c3-day-06.md) |
 | 7 | 2026-12-04 | 规划（第三轮） | [c3-day-07.md](notes/c3-day-07.md) |
+| 8 | 2026-12-06 | 反思与自我纠错（第三轮） | [c3-day-08.md](notes/c3-day-08.md) |
