@@ -80,3 +80,4 @@
 * [Day 06 · ReAct（第三轮）](notes/c3-day-06.md)
 * [Day 07 · 规划（第三轮）](notes/c3-day-07.md)
 * [Day 08 · 反思与自我纠错（第三轮）](notes/c3-day-08.md)
+* [Day 09 · 记忆机制（第三轮）](notes/c3-day-09.md)

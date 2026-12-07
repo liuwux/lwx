@@ -1,8 +1,8 @@
 # 学习进度
 
-next_day: 9
+next_day: 10
 cycle: 3
-last_run: 2026-12-06
+last_run: 2026-12-07
 
 ## 你的反馈
 
@@ -93,3 +93,4 @@ last_run: 2026-12-06
 | 6 | 2026-12-03 | ReAct（第三轮） | [c3-day-06.md](notes/c3-day-06.md) |
 | 7 | 2026-12-04 | 规划（第三轮） | [c3-day-07.md](notes/c3-day-07.md) |
 | 8 | 2026-12-06 | 反思与自我纠错（第三轮） | [c3-day-08.md](notes/c3-day-08.md) |
+| 9 | 2026-12-07 | 记忆机制（第三轮） | [c3-day-09.md](notes/c3-day-09.md) |
