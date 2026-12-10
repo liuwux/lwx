@@ -1,8 +1,8 @@
 # 学习进度
 
-next_day: 12
+next_day: 13
 cycle: 3
-last_run: 2026-12-09
+last_run: 2026-12-10
 
 ## 你的反馈
 
@@ -96,3 +96,4 @@ last_run: 2026-12-09
 | 9 | 2026-12-07 | 记忆机制（第三轮） | [c3-day-09.md](notes/c3-day-09.md) |
 | 10 | 2026-12-08 | RAG 基础（第三轮） | [c3-day-10.md](notes/c3-day-10.md) |
 | 11 | 2026-12-09 | RAG 进阶（第三轮） | [c3-day-11.md](notes/c3-day-11.md) |
+| 12 | 2026-12-10 | Agentic RAG（第三轮） | [c3-day-12.md](notes/c3-day-12.md) |

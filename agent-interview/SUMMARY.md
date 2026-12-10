@@ -83,3 +83,4 @@
 * [Day 09 · 记忆机制（第三轮）](notes/c3-day-09.md)
 * [Day 10 · RAG 基础（第三轮）](notes/c3-day-10.md)
 * [Day 11 · RAG 进阶（第三轮）](notes/c3-day-11.md)
+* [Day 12 · Agentic RAG（第三轮）](notes/c3-day-12.md)
