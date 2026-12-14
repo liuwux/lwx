@@ -84,3 +84,4 @@
 * [Day 10 · RAG 基础（第三轮）](notes/c3-day-10.md)
 * [Day 11 · RAG 进阶（第三轮）](notes/c3-day-11.md)
 * [Day 12 · Agentic RAG（第三轮）](notes/c3-day-12.md)
+* [Day 13 · 上下文工程（第三轮）](notes/c3-day-13.md)
